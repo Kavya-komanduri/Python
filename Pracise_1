@@ -1,0 +1,54 @@
+# Online Python compiler (interpreter)
+# Write and run Python online using this editor.
+#Basics
+print("Hello! Python")
+print(2+3)
+print("2+4")
+print('Hi')
+print("'Hi'")
+#print(""Hi" ")
+#Variables
+name = "Anvika" 
+salary = 100000
+print(name , "Salary :" , salary)
+salary = 200000
+print(name , "Salary :" , salary)
+#Type Conversion
+age= "25"
+print("age :" ,int(age)+1)##Explicit conversion
+##implicit conversion
+total = 45
+print("total:", total+5.5)
+##Input/Output 
+#name = input("Please enter your name:")
+#print(name)
+#Operators
+Bill= 400
+Friends=15
+print (Bill/Friends)
+print(Bill//Friends)
+print(Bill%Friends)
+print(Bill*Friends)
+
+#List 
+lst = [1,2,3,4,5,3,4]
+print("list:",lst)
+lst.append(6)
+print("After appending lst:",lst)
+lst.remove(4)
+print("After removing lst:",lst)
+lst.sort()
+print("After sorting lst:",lst)
+lst.index(2)
+print("lst index:",lst.index(3))
+#Tuple
+
+tpl =(1,2,3,4,5,6,7,5)
+print("tuple",tpl)
+
+set={1,2,3,4,5,0}
+print(set)
+
+
+
+
